@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Neelam 
 
-<!--
-**neelamobaid/neelamobaid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a CS student based in Pakistan.
 
-Here are some ideas to get you started:
+I enjoy turning ideas into real projects while continuously learning how software is designed, built, and managed.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm exploring Python development, project management, and software engineering through personal projects and internships.
+
+Currently Working On
+
+* Project Management Internship
+* Strengthening my Python development skills
+
+Tech Stack
+
+Python • C++ • MySQL • Git & GitHub • VS Code • Jira • Figma
+
+You Can Reach Me Here
+
+* GitHub: https://github.com/neelamobaid
+* LinkedIn: https://linkedin.com/in/neelam-obaid
+* Email: [neelamobaid12@gmail.com](mailto:neelamobaid12@gmail.com)
+
+
